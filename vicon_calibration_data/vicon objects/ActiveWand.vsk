@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<KinematicModel VERSION="2.5">
+	<Parameters>
+		<Parameter NAME="MarkerAX" VALUE="168.86000061035156" PRIOR="168.86000061035156" HIDDEN="false"/>
+		<Parameter NAME="MarkerAY" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerAZ" VALUE="25" PRIOR="25" HIDDEN="false"/>
+		<Parameter NAME="MarkerBX" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerBY" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerBZ" VALUE="25" PRIOR="25" HIDDEN="false"/>
+		<Parameter NAME="MarkerCX" VALUE="-70.800003051757813" PRIOR="-70.800003051757813" HIDDEN="false"/>
+		<Parameter NAME="MarkerCY" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerCZ" VALUE="25" PRIOR="25" HIDDEN="false"/>
+		<Parameter NAME="MarkerDX" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerDY" VALUE="128.91000366210938" PRIOR="128.91000366210938" HIDDEN="false"/>
+		<Parameter NAME="MarkerDZ" VALUE="25" PRIOR="25" HIDDEN="false"/>
+		<Parameter NAME="MarkerEX" VALUE="9" PRIOR="9" HIDDEN="false"/>
+		<Parameter NAME="MarkerEY" VALUE="248.8800048828125" PRIOR="248.8800048828125" HIDDEN="false"/>
+		<Parameter NAME="MarkerEZ" VALUE="25" PRIOR="25" HIDDEN="false"/>
+	</Parameters>
+	<Skeleton RGB="93 93 93">
+		<Segment NAME="Root" BOUNDS="0 0 0 0 0 0" INERTIA="0 0 0" RGB="255 255 255">
+			<JointFree NAME="World_Root" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" POST-ORIENTATION="0 0 0" POST-POSITION="0 0 0" MEAN="0 0 0 0 0 0" COVARIANCE="10 0 0 0 0 0 0 10 0 0 0 0 0 0 10 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000" T="* * * * * *" SIGNS="+ + + + + +">
+				<JointTemplate MEAN="0 0 0 0 0 0" COVARIANCE="10 0 0 0 0 0 0 10 0 0 0 0 0 0 10 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000" TPOSE-MEAN="0 0 0 0 0 0" TPOSE-COVARIANCE="0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" POST-ORIENTATION="0 0 0" POST-POSITION="0 0 0"/>
+			</JointFree>
+		</Segment>
+	</Skeleton>
+	<MarkerSet>
+		<Markers>
+			<Marker NAME="MarkerA" SEGMENT="Root" POSITION="MarkerAX MarkerAY MarkerAZ" COVARIANCE="50 0 0 0 50 0 0 0 50" RADIUS="7" RGB="255 255 255" STATUS="required">
+				<MarkerTemplate POSITION="MarkerAX MarkerAY MarkerAZ" COVARIANCE="50 0 0 0 50 0 0 0 50"/>
+			</Marker>
+			<Marker NAME="MarkerB" SEGMENT="Root" POSITION="MarkerBX MarkerBY MarkerBZ" COVARIANCE="50 0 0 0 50 0 0 0 50" RADIUS="7" RGB="255 255 255" STATUS="required">
+				<MarkerTemplate POSITION="MarkerBX MarkerBY MarkerBZ" COVARIANCE="50 0 0 0 50 0 0 0 50"/>
+			</Marker>
+			<Marker NAME="MarkerC" SEGMENT="Root" POSITION="MarkerCX MarkerCY MarkerCZ" COVARIANCE="50 0 0 0 50 0 0 0 50" RADIUS="7" RGB="255 255 255" STATUS="required">
+				<MarkerTemplate POSITION="MarkerCX MarkerCY MarkerCZ" COVARIANCE="50 0 0 0 50 0 0 0 50"/>
+			</Marker>
+			<Marker NAME="MarkerD" SEGMENT="Root" POSITION="MarkerDX MarkerDY MarkerDZ" COVARIANCE="50 0 0 0 50 0 0 0 50" RADIUS="7" RGB="255 255 255" STATUS="required">
+				<MarkerTemplate POSITION="MarkerDX MarkerDY MarkerDZ" COVARIANCE="50 0 0 0 50 0 0 0 50"/>
+			</Marker>
+			<Marker NAME="MarkerE" SEGMENT="Root" POSITION="MarkerEX MarkerEY MarkerEZ" COVARIANCE="50 0 0 0 50 0 0 0 50" RADIUS="7" RGB="255 255 255" STATUS="required">
+				<MarkerTemplate POSITION="MarkerEX MarkerEY MarkerEZ" COVARIANCE="50 0 0 0 50 0 0 0 50"/>
+			</Marker>
+		</Markers>
+		<Sticks>
+			<Stick MARKER1="MarkerA" MARKER2="MarkerB" RGB="192 192 192"/>
+			<Stick MARKER1="MarkerB" MARKER2="MarkerC" RGB="192 192 192"/>
+			<Stick MARKER1="MarkerB" MARKER2="MarkerD" RGB="192 192 192"/>
+			<Stick MARKER1="MarkerD" MARKER2="MarkerE" RGB="192 192 192"/>
+		</Sticks>
+	</MarkerSet>
+</KinematicModel>
+

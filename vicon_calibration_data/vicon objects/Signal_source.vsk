@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<KinematicModel VERSION="3.2">
+	<Parameters>
+		<Parameter NAME="Signal_source_Signal_source1_x" VALUE="-72.220863342285156" PRIOR="-72.220863342285156" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source1_y" VALUE="-19.650308609008789" PRIOR="-19.650308609008789" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source1_z" VALUE="-0.64631098508834839" PRIOR="-0.64631098508834839" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source2_x" VALUE="-10.982584953308105" PRIOR="-10.982584953308105" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source2_y" VALUE="11.092732429504395" PRIOR="11.092732429504395" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source2_z" VALUE="-0.94110685586929321" PRIOR="-0.94110685586929321" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source3_x" VALUE="83.203453063964844" PRIOR="83.203453063964844" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source3_y" VALUE="8.5575761795043945" PRIOR="8.5575761795043945" HIDDEN="true"/>
+		<Parameter NAME="Signal_source_Signal_source3_z" VALUE="1.5874178409576416" PRIOR="1.5874178409576416" HIDDEN="true"/>
+	</Parameters>
+	<Skeleton RGB="93 93 93">
+		<Segment NAME="Signal_source" OPACITY="255" BOUNDS="-50 -50 -50 50 50 50" MASS="0" MASS-CENTRE="0 0 0" INERTIA="0 0 0" RGB="255 164 0" HIDDEN="false" DRAW-END-RATIO="1" DRAW-HEIGHT="0.5" DRAW-TWIST="0" DRAW-WIDTH="0.5" DRAW-STYLE="box" DRAW-SHADING="shaded-smooth">
+			<JointFree NAME="World_Signal_source" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0" MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" T="* * * * * *" SIGNS="+ + + + + +" RANGE-CENTRING-STATE="0 0 0 0 0 0" RANGE-MATRIX="29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 29.60881233215332 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000 0 0 0 0 0 0 100000000">
+				<JointTemplate MEAN="0 0 0 0 0 0" COVARIANCE="2.464900016784668 0 0 0 0 0 0 2.464900016784668 0 0 0 0 0 0 246.49000549316406 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000 0 0 0 0 0 0 1000000" TPOSE-MEAN="0 0 0 0 0 0" TPOSE-COVARIANCE="0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612 0 0 0 0 0 0 0.10000000149011612" PRE-ORIENTATION="0 0 0" PRE-POSITION="0 0 0" INVERSE-POST-ORIENTATION="0 0 0" INVERSE-POST-POSITION="0 0 0"/>
+			</JointFree>
+		</Segment>
+	</Skeleton>
+	<MarkerSet>
+		<Markers>
+			<Marker NAME="Signal_source1" RADIUS="12.5" RGB="255 164 0" STATUS="required" VIEW-ANGLE="0"/>
+			<Marker NAME="Signal_source2" RADIUS="12.5" RGB="255 164 0" STATUS="optional" VIEW-ANGLE="0"/>
+			<Marker NAME="Signal_source3" RADIUS="12.5" RGB="255 164 0" STATUS="optional" VIEW-ANGLE="0"/>
+		</Markers>
+		<Sticks>
+			<Stick MARKER1="Signal_source1" MARKER2="Signal_source2" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="Signal_source1" MARKER2="Signal_source3" RGB1="255 164 0" RGB2="255 164 0"/>
+			<Stick MARKER1="Signal_source2" MARKER2="Signal_source3" RGB1="255 164 0" RGB2="255 164 0"/>
+		</Sticks>
+	</MarkerSet>
+	<TargetSet>
+		<Targets>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="Signal_source1" OPACITY="255" POSITION="'Signal_source_Signal_source1_x' 'Signal_source_Signal_source1_y' 'Signal_source_Signal_source1_z'" RGB="93 93 93" SEGMENT="Signal_source" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="Signal_source2" OPACITY="255" POSITION="'Signal_source_Signal_source2_x' 'Signal_source_Signal_source2_y' 'Signal_source_Signal_source2_z'" RGB="93 93 93" SEGMENT="Signal_source" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+			<TargetLocalPointToWorldPoint COVARIANCE="1 0 0 0 1 0 0 0 1" FILL-GAPS="false" GAUSSIAN="true" HIDDEN="false" MARKER="Signal_source3" OPACITY="255" POSITION="'Signal_source_Signal_source3_x' 'Signal_source_Signal_source3_y' 'Signal_source_Signal_source3_z'" RGB="93 93 93" SEGMENT="Signal_source" WEIGHT="1" DRAW-STYLE="None">
+				<TargetLocalPointToWorldPointTemplate COVARIANCE="1 0 0 0 1 0 0 0 1"/>
+			</TargetLocalPointToWorldPoint>
+		</Targets>
+	</TargetSet>
+</KinematicModel>
+

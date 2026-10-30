@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<ApplicationWindows>
+
+  <ContentElement CameraFollowsSelection="0" ViewType="0">3D Orthogonol</ContentElement>
+
+  <SelectionSet>
+    <Cameras Pattern=""/>
+    <Devices Pattern=""/>
+    <Subjects Pattern=""/>
+    <Segments Pattern=""/>
+    <Markers Pattern=""/>
+    <Joints Pattern=""/>
+    <Traces Pattern=""/>
+    <DeviceOutputs Pattern=""/>
+    <DeviceOutputComponents Pattern=""/>
+  </SelectionSet>
+
+</ApplicationWindows>
