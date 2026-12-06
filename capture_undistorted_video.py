@@ -22,25 +22,31 @@ print('################################ PLEASE SET CAM ID FOR PROPER VIDEO #####
 parser = ArgumentParser()
 parser.add_argument('--cam_id', default=0, type=int, help='Specify cam_id using v4l2-ctl')
 parser.add_argument('--save', action='store_true', help='specify explicitly to save video')
-parser.add_argument('--calib_file', required=True, help='Specify which calib file to use from calib folder here')
+parser.add_argument('--calib', required=True, help='Specify which calib file to use from calib folder here')
+parser.add_argument('--fps', default=30, type=int, help="Specify fps of camera")
+parser.add_argument('--input', type=str, help='specify video file')
 args = parser.parse_args()
 
 K_file = None
-with open(args.calib_file) as f:
+with open(args.calib) as f:
     K_file = json.load(f)
 
 CAM_ID = args.cam_id
 width, height = K_file["img_size"]
 RES = (width, height)
 OUTPUT_FOLDER = 'capture_videos'
-FPS = 30
+FPS = args.fps
+cam = None
 
-cam = cv2.VideoCapture(CAM_ID, cv2.CAP_V4L2)
-cam.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*'YUYV')) # type: ignore
-cam.set(cv2.CAP_PROP_FRAME_WIDTH, RES[0])
-cam.set(cv2.CAP_PROP_FRAME_HEIGHT, RES[1])
-cam.set(cv2.CAP_PROP_FPS, FPS)
-cam.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+if args.input:
+    cam = cv2.VideoCapture(args.input)
+else:
+    cam = cv2.VideoCapture(CAM_ID, cv2.CAP_V4L2)
+    cam.set(cv2.CAP_PROP_FOURCC, cv2.VideoWriter_fourcc(*'YUYV')) # type: ignore
+    cam.set(cv2.CAP_PROP_FRAME_WIDTH, RES[0])
+    cam.set(cv2.CAP_PROP_FRAME_HEIGHT, RES[1])
+    cam.set(cv2.CAP_PROP_FPS, FPS)
+    cam.set(cv2.CAP_PROP_BUFFERSIZE, 1)
 
 if not cam.isOpened():
     raise RuntimeError("Could not open camera")

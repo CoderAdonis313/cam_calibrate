@@ -1,6 +1,8 @@
 *.png
 *.jpg
 *.mp4
+!media/tracking-distorted.mp4
+!media/tracking-undistorted.mp4
 .vscode/
 
 
